@@ -22,7 +22,7 @@ The dataset describes ships and their voyages as recorded in sources on the Dutc
 | [Dutch Ships in Asian Waters in the 17th Century](https://doi.org/10.34894/5HGTCD) (Leenstra & Parthesius) | Dutch ships active in Asia; unique ships | 17th century only; overlaps with DAS |
 | [Bookkeeper-General Batavia](https://bgb.huygens.knaw.nl/) | 18th-century transports recorded in Batavia | Not all years; ships not linked across voyages |
 | [Database Generale Zeemonsterrollen](https://dutchshipsandsailors.nl) | Yearly musters of the VOC's intra-Asian fleet | Yearly snapshots rather than voyages |
-| [Monsoon Traders](https://doi.org/10.34894/SAENX2) (Knaap & Sutherland) | Private craft calling at 18th-century Makassar | One port |
+| [Monsoon Traders](https://doi.org/10.34894/SAENX2) (Knaap & Sutherland) | Private craft (incl. non-European) calling at 18th-century Makassar | One port; ships not linked across voyages |
 
 ## Repository structure
 
@@ -60,7 +60,7 @@ The dataset describes ships and their voyages as recorded in sources on the Dutc
 
 ### Hand-curated files
 
-Files ending in `manual_check`, `checked` or `places`, `das/das_yard.csv` and the contents of `das/preprocessed/` record manual matching and checking.
+Files ending in `manual_check`, or `checked`, `das/das_yard.csv` and the contents of `das/preprocessed/` record manual matching and checking.
 
 ## Usage
 
