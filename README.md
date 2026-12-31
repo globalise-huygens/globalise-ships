@@ -3,8 +3,7 @@
 This repository contains a **selection** of the code used to build the *Ships and Shipping in the Dutch East India Company Records* dataset: the notebooks that convert source datasets into our data model and combine the results, together with many of the hand-checked tables they rely on. It is published to make the decisions behind the dataset publicly available.
 
 > **Please note:** this repository is **not comprehensive** and does **not** contain a full pipeline to recreate the dataset. Much was checked and curated by hand, and input data is not included. See the dataset documentation on DataverseNL: [https://doi.org/10.34894/QYC3WM](https://doi.org/10.34894/QYC3WM).
->
-> Rerunning the notebooks generates new random UUIDs (for example `label_id`), so they will not match the published dataset.
+
 
 ## About the dataset
 
