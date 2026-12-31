@@ -1,0 +1,75 @@
+placeID,toponym_original,toponym_standardized,uniqueStandardizedToponymID,GLOB_ID
+DAS_pl001,Amboina,Ambon ID,vocUniquePlaceID_0187,GLOB_129
+DAS_pl002,Amelander Gat,Westgat NL,vocUniquePlaceID_5142,GLOB_BN_03
+DAS_pl003,Amsterdam,Amsterdam NL,vocUniquePlaceID_0207,GLOB2_937
+DAS_pl004,Atjeh,Banda Aceh ID,vocUniquePlaceID_5143,GLOB_512
+DAS_pl005,Bali,Bali ID,vocUniquePlaceID_0425,GLOB2_925
+DAS_pl006,Bantam,Banten ID,vocUniquePlaceID_0441,GLOB2_899
+DAS_pl007,Batavia,Jakarta ID,vocUniquePlaceID_2357,GLOB2_894
+DAS_pl008,Bathicaloa,Batticaloa LK,vocUniquePlaceID_5144,GLOB_793_HUM_1
+DAS_pl009,Bengal,Bengal IN,vocUniquePlaceID_0534,GLOB_796
+DAS_pl010,Bergen,Bergen NO,vocUniquePlaceID_0556,GLOB_BN_112
+DAS_pl011,Bergen (Norway),Bergen NO,vocUniquePlaceID_0556,GLOB_BN_112
+DAS_pl012,Cadiz,Cádiz ES,vocUniquePlaceID_0942,GLOB_222
+DAS_pl013,Cambodia,Cambodia KH,vocUniquePlaceID_5145,GLOB_BN_113
+DAS_pl014,Ceylon,Sri Lanka LK,vocUniquePlaceID_4296,GLOB_800
+DAS_pl015,Ceylon?,Sri Lanka LK,vocUniquePlaceID_4296,GLOB_800
+DAS_pl016,China,China CN,vocUniquePlaceID_1033,GLOB2_895
+DAS_pl017,Cochin,Cochin IN,vocUniquePlaceID_1061,GLOB_299
+DAS_pl018,Colombo,Colombo LK,vocUniquePlaceID_1070,GLOB_806
+DAS_pl019,Cork,Cork IE,vocUniquePlaceID_1079,GLOB_BN_27
+DAS_pl020,Coromandel,Coromandel IN,vocUniquePlaceID_1082,GLOB_40
+DAS_pl021,Djaratan,Gresik ID,vocUniquePlaceID_5146,GLOB_122
+DAS_pl022,Eems,Ems River NL,vocUniquePlaceID_1513,GLOB_BN_114
+DAS_pl023,Elbe,Elbe River DE,vocUniquePlaceID_1467,GLOB_BN_115
+DAS_pl024,Engano,Pulau Enggano ID,vocUniquePlaceID_5147,GLOB2_1724
+DAS_pl025,Enkhuizen,Enkhuizen NL,vocUniquePlaceID_1528,GLOB2_1166
+DAS_pl026,Gale,Galle LK,vocUniquePlaceID_1686,GLOB_51_HUM_1
+DAS_pl027,Gamron,Bandar Abbas IR,vocUniquePlaceID_5148,GLOB_158
+DAS_pl028,Gl¸ckstadt,Glückstadt DE,vocUniquePlaceID_1782,GLOB_BN_35
+DAS_pl029,Goa,Goa IN,vocUniquePlaceID_1783,GLOB_827
+DAS_pl030,Goeree,Goeree NL,vocUniquePlaceID_1787,GLOB_BN_117
+DAS_pl031,Grevelingen,Grevelingen NL,vocUniquePlaceID_5149,GLOB_BN_118
+DAS_pl032,Hellevoetsluis,Hellevoetsluis NL,vocUniquePlaceID_2073,GLOB_BN_119
+DAS_pl033,Jacatra,Jakarta ID,vocUniquePlaceID_2357,GLOB2_894
+DAS_pl034,Johore,Johore MY,vocUniquePlaceID_5150,GLOB_134
+DAS_pl035,La Rochelle,La Rochelle FR,vocUniquePlaceID_2648,GLOB_BN_120
+DAS_pl036,Lisbon,Lisbon PT,vocUniquePlaceID_2835,GLOB2_1082
+DAS_pl037,Lorient,Lorient FR,vocUniquePlaceID_2876,GLOB_BN_121
+DAS_pl038,Maas,Maas NL,vocUniquePlaceID_5151,GLOB_BN_122
+DAS_pl039,Macassar,Makassar ID,vocUniquePlaceID_2958,GLOB_189
+DAS_pl040,Madagascar,Madagascar MG,vocUniquePlaceID_2948,GLOB_184
+DAS_pl041,Malabar,Malabar IN,vocUniquePlaceID_2960,GLOB_405
+DAS_pl042,Masulipatnam,Machilīpatnam IN,vocUniquePlaceID_5152,GLOB_352
+DAS_pl043,Mauritius,Mauritius MU,vocUniquePlaceID_3017,GLOB_536
+DAS_pl044,Middelburg,Middelburg NL,vocUniquePlaceID_3091,GLOB2_1912
+DAS_pl045,Mocha,Mocha YE,vocUniquePlaceID_5153,GLOB_74
+DAS_pl046,Negapatnam,Negapatam IN,vocUniquePlaceID_5154,GLOB_636
+DAS_pl047,Negombo,Negombo LK,vocUniquePlaceID_5155,GLOB_373_HUM_1
+DAS_pl048,Norway,Norway NO,vocUniquePlaceID_3385,GLOB_BN_123
+DAS_pl049,Ooster Eems,Ems River NL,vocUniquePlaceID_1513,GLOB_BN_114
+DAS_pl050,Patria,Nederland NL,vocUniquePlaceID_5156,GLOB2_E_6
+DAS_pl051,Persia,Persia IR,vocUniquePlaceID_5157,GLOB_661
+DAS_pl052,Plymouth,Plymouth GB,vocUniquePlaceID_3700,GLOB2_1743
+DAS_pl053,Pondicherry,Puducherry IN,vocUniquePlaceID_5158,GLOB_656
+DAS_pl054,Portsmouth,Portsmouth GB,vocUniquePlaceID_3730,GLOB_BN_73
+DAS_pl055,Pulicat,Pulicat IN,vocUniquePlaceID_3753,GLOB_82
+DAS_pl056,Rammekens,Fort Rammekens NL,vocUniquePlaceID_5159,GLOB_BN_74
+DAS_pl057,Riga,Riga LV,vocUniquePlaceID_3869,GLOB_BN_124
+DAS_pl058,Rochefort,Rochefort FR,vocUniquePlaceID_3892,GLOB_BN_125
+DAS_pl059,Rotterdam,Rotterdam NL,vocUniquePlaceID_3933,GLOB2_1085
+DAS_pl060,Setubal,Setúbal PT,vocUniquePlaceID_4167,GLOB_BN_126
+DAS_pl061,Surat,Sūrat IN,vocUniquePlaceID_4405,GLOB_437
+DAS_pl062,Tegenapatnam,Taingapatam IN,vocUniquePlaceID_5160,GLOB_919
+DAS_pl063,Ternate,Ternate ID,vocUniquePlaceID_4460,GLOB2_900
+DAS_pl064,Terschelling,Terschelling NL,vocUniquePlaceID_4462,GLOB_BN_96
+DAS_pl065,Texel,Texel NL,vocUniquePlaceID_4473,GLOB2_1239
+DAS_pl066,The Cape,Cape of Good Hope ZA,vocUniquePlaceID_0970,GLOB_479
+DAS_pl067,Tidore,Pulau Tidore ID,vocUniquePlaceID_5161,GLOB2_1549
+DAS_pl068,Trondheim,Trondheim NO,vocUniquePlaceID_4538,GLOB_BN_127
+DAS_pl069,Tuticorin,Thoothukudi IN,vocUniquePlaceID_5162,GLOB_442
+DAS_pl070,Veere,Veere NL,vocUniquePlaceID_4635,GLOB_BN_100
+DAS_pl071,Vlie,Vlieland NL,vocUniquePlaceID_4697,GLOB_BN_102
+DAS_pl072,Vlissingen,Vlissingen NL,vocUniquePlaceID_4701,GLOB_BN_103
+DAS_pl073,Wielingen,Wielingen BE,vocUniquePlaceID_5163,GLOB_BN_107
+DAS_pl074,Zeeland,Zeeland NL,vocUniquePlaceID_5072,

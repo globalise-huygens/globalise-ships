@@ -1,0 +1,14 @@
+.DS_Store
+.ipynb_checkpoints/
+
+# input data (not redistributed here)
+data/
+reference/
+
+# outputs: the dataset is published on DataverseNL
+out/
+*/out/
+das/scratch/
+
+# working copy of the dataset documentation
+README - GLOBALISE*.md

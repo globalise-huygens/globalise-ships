@@ -1,0 +1,147 @@
+matched_id,matched_label,glob_id,pref_label
+791,kaap de goede hoop,GLOB_479,Cape of Good Hope
+792,rio de la goa,GLOB2_1791,Lusutfu
+793,mauritius,GLOB_536,Mauritius
+794,mokka,GLOB_74,Mocha
+795,isfahan,GLOB_57,Isfahan
+796,gamron,GLOB_158,Bandar Abbas
+797,kharg,GLOB_577,Kharg Island
+798,basra,GLOB_12,Basrah
+799,band-e kong,GLOB2_1712,Bandar-e Kong
+801,agra ,GLOB_849,Agra
+802,burhanpur,GLOB2_1730,Burhānpur
+803,ahmadabad,GLOB_518,Ahmedabad
+804,bharuch,GLOB_23,Bharuch
+805,baroda,GLOB_22,Vadodara
+806,khambat,GLOB_493,Khambhat
+808,malabar,GLOB_405,Malabar Coast
+809,quilon,GLOB_38,Kollam
+810,cannanur,GLOB_29,Kannur
+811,kayamkulam ,GLOB_26,Kayamkulam
+812,ponnani,GLOB_366,Ponnani
+813,purakkad,GLOB_200,Pirakkād
+815,galle,GLOB_51,Galle
+816,jaffna,GLOB_538,Jaffna
+817,tuticorin,GLOB_442,Thoothukudi
+818,trincomale,GLOB_420,Trincomalee
+819,matara,GLOB_71,Matara (Sri Lanka)
+820,kalpitiya,GLOB_27,Kalpitiya
+821,"comorijn, kaap",GLOB_877,Kanniyākumāri
+822,kottar,GLOB_42,Kottar
+823,tengapattanam,GLOB_920,Thengapattanam
+824,mannar,GLOB_67,Mannar Island
+826,jagannathpur,GLOB_E_32,Jagannadhapuram
+827,daatzeram,GLOB2_987,Drākshārāma
+828,palicol,GLOB_760,Palakollu
+829,masulipatnam,GLOB_352,Machilipatnam
+830,pulicat,GLOB_82,Pulicat
+831,sadras,GLOB_96,Sadras
+832,pondicherry,GLOB_656,Puducherry
+833,tierepopelier,GLOB_NB_87,Thirupathiripuliyur
+834,tegenapatnam,GLOB_919,Devenampatnam
+835,porto novo,GLOB2_942,Parangipettai
+836,conjemere,GLOB2_1182,Koonimedu
+837,nagapattinam,GLOB_636,Nagapattinam
+839,chinsura,GLOB_693,Chunchura
+840,patna,GLOB_85,Patna
+841,balasore,GLOB_503,Balasore
+842,kasimbazar,GLOB_594,Cossimbazar
+843,dhaka,GLOB_348,Dhaka (Bangladesh)
+844,murshidabad,GLOB_265,Murshidabad
+845,siam,GLOB_539,Siam
+846,ligor,GLOB2_926,Nakhon Si Thammarat
+847,malakka,GLOB2_897,Malacca
+848,selangor ,GLOB_469,Kuala Selangor
+850,jambi,GLOB_533,Kota Jambi
+851,palembang,GLOB2_902,Palembang
+853,priaman,GLOB_378,Pariaman
+854,airhadji,GLOB_514,Airhaji
+855,baros,GLOB2_923,Barus
+856,airbangis,GLOB_581,Air Bangis
+857,indrapura,GLOB2_949,Indrapura
+858,pulau tjinkuk,GLOB_491,Pulau Cingkuak
+859,atjeh,GLOB_512,Banda Aceh
+860,bantam,GLOB2_899,Banten
+861,batavia,GLOB2_894,Jakarta
+862,cheribon,GLOB_593,Cirebon
+863,indramaju,GLOB_821,Indramayu
+864,pamotangh,GLOB_BN_245,Pamotangh
+865,japara,GLOB2_910,Jepara
+866,semarang,GLOB_456,Semarang
+867,tegal,GLOB_458,Tegal
+868,pekalongan,GLOB_377,Pekalongan
+869,demak,GLOB_382,Demak
+870,djokjakarta,GLOB_570,Yogyakarta
+871,surakarta,GLOB_607,Surakarta
+872,djoana,GLOB_59,Juwana
+873,rembang,GLOB2_936,Rembang
+874,surabaja,GLOB_608,Surabaya
+875,sumenep,GLOB_471,Sumenep
+876,banyuwangi,GLOB2_1895,Banyuwangi
+877,ternate,GLOB2_900,Ternate
+878,makéan,GLOB_543,Pulau Makian
+879,batjan,GLOB_14,Pulau Bacan
+880,menado,GLOB_404,Manado
+881,gorontalo,GLOB2_954,Gorontalo
+882,limbotto,GLOB2_1430,Limboto
+883,kwandang,GLOB_BN_243,Kwandang
+884,sulabesi,GLOB_440,Pulau Sanana
+885,amboina,GLOB_129,Pulau Ambon
+886,haruku,GLOB_79,Pulau Haruku
+887,buru,GLOB_672,Pulau Buru
+888,hila,GLOB2_1009,Hila
+889,saparua,GLOB_55,Pulau Saparua
+890,larike,GLOB2_1001,Larike
+891,manipa,GLOB2_975,Pulau Manipa
+892,serikkembelo,GLOB2_1132,Serikambela
+893,asahoedi,GLOB_BN_181,Asaudi
+894,banda-neira,GLOB_77,Banda Neira
+895,rosingain,GLOB2_995,Pulau Hatta
+896,laontang ,GLOB_BN_242,Laontang
+897,lonthoir,GLOB2_1515,Pulau Banda Besar
+898,wayer,GLOB2_1081,Wayer
+899,"ai, pulau",GLOB_151,Pulau Ai
+900,kisar,GLOB2_1029,Pulau Kisar
+901,solor,GLOB2_946,Pulau Solor
+902,kupang,GLOB_489,Kupang
+903,pontianak,GLOB3_115,Pontianak
+904,bandjarmasin,GLOB_523,Banjarmasin
+905,makassar,GLOB_189,Makassar
+906,saleyer,GLOB2_967,Selayar Island
+908,tonkin,GLOB_921,Đàng Ngoài
+909,amoy,GLOB_516,Xiamen
+910,kanton,GLOB_33,Guangzhou
+911,hoksieu,GLOB_113,Fuzhou
+912,nagasaki,GLOB_407,Nagasaki
+925,surat,GLOB_437,Surat
+926,padang,GLOB2_905,Padang
+927,colombo,GLOB_806,Colombo
+928,golconda,GLOB2_965,Golconda
+929,hooghly,GLOB_552,Hugli
+930,ayutthaya,GLOB2_1852,Phra Nakhon Si Ayutthaya
+931,gresik,GLOB_556,Gresik
+932,timor,GLOB_832,Timor Island
+933,delft,GLOB2_1107,Delft
+934,amsterdam,GLOB2_937,Amsterdam
+935,cochin,GLOB_299,Cochin
+936,rotterdam,GLOB2_1085,Rotterdam
+937,hoorn,GLOB2_1212,Hoorn
+939,bimlipatam,GLOB_19,Bhimunipatnam
+940,bima,GLOB2_907,Bima
+945,sumbawa,GLOB2_944,Pulau Sumbawa
+946,muscat,GLOB_638,Muscat
+948,lampong toulang bawang,GLOB_833,Tulang Bawang
+949,bantaeng,GLOB2_998,Bantaeng
+950,kelang,GLOB_PY_7,Kelang (region)
+951,danda rajapur,GLOB_742,Danda-Rajpuri
+952,bandar bushire,GLOB_474,Bushehr
+953,quada,GLOB_90,Kedah
+954,zeeland,GLOB_BN_110,Zeeland
+955,enkhuizen,GLOB2_1166,Enkhuizen
+956,arakan en pegu,GLOB2_E_4,Burma
+961,cochin-china,GLOB_566,Đàng Trong
+962,kedah,GLOB_90,Kedah
+963,calicoilan,GLOB_26,Kayamkulam
+964,kaap comorijn,GLOB_877,Kanniyākumāri
+965,mandar,GLOB_649,Mandar
+966,pamanukan,GLOB2_1300,Pamanukan
