@@ -75,7 +75,7 @@ If you use the **dataset**, please cite the DataverseNL deposit:
 
 The **code** in this repository is released under the [MIT License](LICENSE).
 
-The **dataset** is not covered by this license. It is published on DataverseNL under CC-BY-4.0.
+The **dataset** is not covered by this license. It is published on DataverseNL under CC-BY-SA-4.0.
 
 ## Contact
 
